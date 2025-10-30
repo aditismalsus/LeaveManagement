@@ -1,0 +1,6 @@
+{
+  "container": "spfx-container",
+  "accessKey": "<your-access-key>",
+  "account": "<your-storage-account>",
+  "uploadPath": "<upload-path>"
+}

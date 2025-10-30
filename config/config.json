@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/config.schema.json",
+  "entries": [
+    {
+      "entry": "lib/webparts/zenithLeaveAttendance/ZenithLeaveAttendanceWebPart.js",
+      "manifest": "src/webparts/zenithLeaveAttendance/ZenithLeaveAttendanceWebPart.manifest.json"
+    }
+  ]
+}

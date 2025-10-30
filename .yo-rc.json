@@ -1,0 +1,15 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "isCreatingSolution": true,
+    "environment": "spo",
+    "componentType": "webpart",
+    "framework": "react",
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "componentName": "ZenithLeaveAttendance",
+    "componentDescription": "Zenith Leave Management and Attendance",
+    "solutionName": "zenith-leave-attendance-client-side-solution",
+    "libraryName": "zenith-leave-attendance-client-side-solution",
+    "packageManager": "npm"
+  }
+}

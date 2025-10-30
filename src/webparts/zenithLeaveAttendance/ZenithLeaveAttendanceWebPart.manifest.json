@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c5a0e41b-6d3a-4ac9-93e5-8167b1b3e83b",
+  "alias": "ZenithLeaveAttendanceWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsTab"],
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Zenith Leave & Attendance" },
+    "description": { "default": "Zenith Leave & Attendance System" },
+    "officeFabricIconFontName": "WorkforceManagement",
+    "properties": {
+      "description": "Zenith Leave & Attendance"
+    }
+  }]
+}

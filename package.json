@@ -1,26 +1,33 @@
 {
-  "name": "zenith---leave-&-attendance-system",
+  "name": "zenith-leave-attendance-client-side-solution",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "main": "lib/index.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "gulp bundle --ship",
+    "serve": "gulp serve",
+    "package-solution": "gulp package-solution --ship",
+    "clean": "gulp clean"
   },
   "dependencies": {
     "@microsoft/sp-core-library": "^1.21.1",
-    "@microsoft/sp-property-pane": "^1.21.1",
     "@microsoft/sp-webpart-base": "^1.21.1",
     "@microsoft/sp-loader": "^1.21.1",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "@microsoft/sp-property-pane": "^1.21.1",
+    "@microsoft/sp-office-ui-fabric-core": "^1.21.1",
+    "@microsoft/sp-http": "^1.21.1",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
     "bootstrap": "^5.3.8"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
+    "@microsoft/sp-build-web": "^1.21.1",
+    "@microsoft/sp-module-interfaces": "^1.21.1",
+    "@microsoft/sp-tslint-rules": "^1.21.1",
+    "@microsoft/gulp-core-build": "^3.17.10",
+    "@types/react": "^17.0.52",
+    "@types/react-dom": "^17.0.19",
+    "gulp": "^4.0.2",
+    "typescript": "^4.5.5"
   }
 }

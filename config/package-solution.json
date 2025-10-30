@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "zenith-leave-attendance-client-side-solution",
+    "id": "00000000-0000-0000-0000-000000000000",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "features": []
+  },
+  "paths": {
+    "zippedPackage": "solution/zenith-leave-attendance.sppkg"
+  }
+}
