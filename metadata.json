@@ -1,0 +1,5 @@
+{
+  "name": "Zenith - Leave & Attendance System",
+  "description": "A modern, intuitive leave and attendance management system built with React and Tailwind CSS. It allows employees to clock in/out, view their attendance history, request leave, and track the status of their requests.",
+  "requestFramePermissions": []
+}
